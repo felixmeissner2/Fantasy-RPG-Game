@@ -69,18 +69,9 @@ Ein umfassendes, professionell strukturiertes **Text-Adventure RPG** in Python m
 - Status-Balken für HP/Mana
 - Responsive Benutzeroberfläche
 
-## 🚀 So spielst du
-
-### Installation
-```bash
-# Python 3.8+ erforderlich
-git clone <repo>
-cd fantasy-rpg
-```
-
 ### Spielen
 ```bash
-python main.py
+python gui_main.py
 ```
 
 ### Erstes Spiel
