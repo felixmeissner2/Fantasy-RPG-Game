@@ -1,0 +1,21 @@
+# Fantasy RPG - Python Requirements
+# Alle notwendigen Abhängigkeiten für das RPG-Spiel
+
+# Das Spiel verwendet hauptsächlich die Python Standard Library
+# Python 3.8+ wird empfohlen
+
+# Optional: Für verbesserte Funktionalität (nicht erforderlich für Spielen)
+
+# Für bessere Kommandozeilen-Ausgabe (optional)
+colorama>=0.4.4
+
+# Für erweiterte Debugging-Funktionalität (optional)
+ipython>=7.0.0
+
+# Für Entwicklung & Testing
+pytest>=6.0.0
+black>=21.0.0
+pylint>=2.0.0
+
+# Für Performance-Monitoring (optional)
+memory-profiler>=0.58.0
