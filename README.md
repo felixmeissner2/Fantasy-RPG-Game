@@ -69,45 +69,6 @@ Ein umfassendes, professionell strukturiertes **Text-Adventure RPG** in Python m
 - Status-Balken für HP/Mana
 - Responsive Benutzeroberfläche
 
-## 📁 Dateistruktur
-
-```
-10 Spezialisierte Module:
-│
-├── game_constants.py (1500+ Zeilen)
-│   └─ Alle Spiel-Konstanten, Enums, Konfiguration
-│
-├── player.py (1200+ Zeilen)
-│   └─ Spieler-Klasse, Attribute, Skills, Progression
-│
-├── items.py (1000+ Zeilen)
-│   └─ Item-System, Inventar, Item-Factory, Seltenheitsgrad
-│
-├── enemy.py (800+ Zeilen)
-│   └─ Gegner-Klassen, Boss-System, Monster-Datenbank
-│
-├── combat.py (1200+ Zeilen)
-│   └─ Kampfsystem, Rundenlogik, Duell-System
-│
-├── save_system.py (1100+ Zeilen)
-│   └─ Speichern/Laden, Achievements, Leaderboard, Statistiken
-│
-├── quests.py (1000+ Zeilen)
-│   └─ Quest-System, verschiedene Quest-Typen, Daily Quests
-│
-├── locations.py (900+ Zeilen)
-│   └─ Orte, Dungeons, Events, LocationManager
-│
-├── npc.py (1000+ Zeilen)
-│   └─ NPC-System, Dialog, Shops, Begleiter, Beziehungen
-│
-├── ui.py (900+ Zeilen)
-│   └─ Menüs, UI-Management, Eingabebehandlung
-│
-└── main.py (1500+ Zeilen)
-    └─ Hauptspiel-Loop, Event-Management, Integration
-```
-
 ## 🚀 So spielst du
 
 ### Installation
